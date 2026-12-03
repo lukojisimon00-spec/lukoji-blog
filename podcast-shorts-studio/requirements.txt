@@ -1,0 +1,15 @@
+# Core pipeline (all free / open source)
+numpy>=1.26
+opencv-python-headless>=4.9
+mediapipe>=0.10.14
+faster-whisper>=1.0
+pillow>=10
+yt-dlp>=2024.1
+# Web app
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+# Optional: editorial selection + visual cue planning + reference description by Claude
+anthropic>=0.40
+# Optional: render country flags from SVG
+cairosvg>=2.7
