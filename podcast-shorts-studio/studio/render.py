@@ -7,7 +7,6 @@ written to the QA report (they are measured, not assumed).
 from __future__ import annotations
 
 import logging
-import math
 import subprocess
 from pathlib import Path
 

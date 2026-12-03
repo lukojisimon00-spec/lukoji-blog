@@ -104,3 +104,25 @@ def _majority(vals):
     if not vals:
         return None
     return max(set(vals), key=vals.count)
+
+
+def refine_onsets(words: list[dict], audio, sr: int = 16000, early_tol: float = 0.06) -> int:
+    """Never show a word before it is heard: move each word start forward to the measured voice onset
+    (first 10 ms frame above 35% of the local peak) when Whisper placed it too early. Returns #fixed."""
+    import numpy as np
+
+    hop = sr // 100
+    fixed = 0
+    for k, w in enumerate(words):
+        a, b = int((w["s"] - 0.25) * sr), int((w["s"] + 0.35) * sr)
+        seg = audio[max(0, a):max(0, b)]
+        if len(seg) < hop * 3:
+            continue
+        rms = np.sqrt(np.convolve(seg ** 2, np.ones(hop) / hop, "valid")[::hop])
+        if rms.max() < 1e-3:
+            continue
+        onset = max(0, a) / sr + int(np.argmax(rms > 0.35 * rms.max())) / 100
+        if onset > w["s"] + early_tol and onset < w["e"] - 0.04:
+            w["s"] = round(onset - 0.02, 3)
+            fixed += 1
+    return fixed

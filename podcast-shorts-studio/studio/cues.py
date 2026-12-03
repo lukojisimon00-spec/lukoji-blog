@@ -259,3 +259,36 @@ def plan_cues(words: list[dict], clip_start: float, density: str, instructions: 
         except Exception as e:
             log.warning("LLM cue planning failed: %s", e)
     return schedule(cues, words, clip_start, density)
+
+
+def anchor_extra(extra: list[dict], words: list[dict]) -> list[dict]:
+    """Directed cues: {"said": "<exact spoken phrase>", "icon"|"type", "label", "tone", "occurrence"}.
+    Anchored on the phrase in the transcript; refused if the phrase or the label words are not spoken."""
+    norm = [_n(w["w"]) for w in words]
+    vocab = set(norm)
+    out = []
+    for e in extra:
+        ph = [_n(x) for x in str(e.get("said", "")).split() if _n(x)]
+        if not ph:
+            continue
+        hits = [k for k in range(len(norm) - len(ph) + 1) if norm[k:k + len(ph)] == ph]
+        occ = int(e.get("occurrence", 1)) - 1
+        if not hits or occ >= len(hits):
+            log.warning("directed cue phrase not found: %s", e.get("said"))
+            continue
+        w0 = hits[occ]
+        w1 = w0 + len(ph) - 1
+        label = str(e.get("label") or " ".join(words[i]["w"] for i in range(w0, w1 + 1))).strip(" ,.;:!?")
+        if any(_n(x) and _n(x) not in vocab for x in label.split()):
+            log.warning("directed cue label uses unspoken words, refused: %s", label)
+            continue
+        kind = e.get("type", "concept")
+        cue = _cue(kind, w0, w1, prio=float(e.get("prio", 0.95)), icon=e.get("icon", "idea"),
+                   tone=e.get("tone", "neutral"), label=label.upper(), why=e.get("why", "dirigée"))
+        if kind != "concept":  # numbers/places must come from the rule parser for exact values
+            parsed = [c for c in rule_cues(words[w0:w1 + 1])]
+            if not parsed:
+                continue
+            cue = {**parsed[0], "w0": parsed[0]["w0"] + w0, "w1": parsed[0]["w1"] + w0, "prio": cue["prio"]}
+        out.append(cue)
+    return out

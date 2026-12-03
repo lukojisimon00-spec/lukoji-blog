@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podcast → Shorts Studio</title>
+<style>
+  :root { --bg:#0e0f12; --panel:#17191e; --line:#2a2d35; --txt:#e9eaee; --mut:#9aa0ac; --acc:#ffd400; --ok:#2ee59d; --bad:#ff5c5c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 Inter, system-ui, sans-serif; background:var(--bg); color:var(--txt); }
+  header { padding:20px 28px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }
+  header h1 { font-size:20px; margin:0; } header h1 b { color:var(--acc); }
+  #env { color:var(--mut); font-size:13px; }
+  main { max-width:1180px; margin:0 auto; padding:24px 28px 80px; }
+  .steps { display:flex; gap:8px; margin-bottom:22px; flex-wrap:wrap; }
+  .steps span { padding:6px 12px; border-radius:20px; background:var(--panel); color:var(--mut); font-size:13px; }
+  .steps span.on { background:var(--acc); color:#000; font-weight:700; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:20px; margin-bottom:18px; }
+  section h2 { margin:0 0 14px; font-size:17px; }
+  label { display:block; font-size:13px; color:var(--mut); margin:12px 0 4px; }
+  input[type=text], textarea, select { width:100%; background:#0b0c0f; color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:9px 11px; font:inherit; }
+  textarea { min-height:70px; }
+  button { background:var(--acc); color:#000; border:0; border-radius:9px; padding:10px 18px; font-weight:700; cursor:pointer; font:inherit; font-weight:700; }
+  button.sec { background:#2a2d35; color:var(--txt); }
+  button:disabled { opacity:.4; cursor:default; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .bar { height:8px; background:#0b0c0f; border-radius:6px; overflow:hidden; margin:10px 0; }
+  .bar i { display:block; height:100%; background:var(--acc); width:0; transition:width .4s; }
+  .log { font:12px/1.5 ui-monospace, monospace; color:var(--mut); max-height:180px; overflow:auto; white-space:pre-wrap; }
+  .topics { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+  .topic { background:#0b0c0f; border:1px solid var(--line); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; }
+  .topic .n { color:var(--acc); font-weight:800; font-size:13px; }
+  .topic .q { font-style:italic; }
+  .topic small { color:var(--mut); }
+  .topic video { width:100%; border-radius:8px; background:#000; max-height:170px; }
+  .outs { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+  .outs video { width:100%; aspect-ratio:9/16; background:#000; border-radius:10px; }
+  .chk { font-size:12px; color:var(--mut); }
+  .ok { color:var(--ok); } .ko { color:var(--bad); }
+  .refs { display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; }
+  .refs img { width:100%; max-height:340px; object-fit:contain; background:#0b0c0f; border-radius:8px; }
+  .sw { display:inline-block; width:18px; height:18px; border-radius:4px; margin-right:3px; vertical-align:middle; border:1px solid #0006; }
+  .err { color:var(--bad); white-space:pre-wrap; font-size:13px; }
+  .hidden { display:none; }
+  a { color:var(--acc); }
+  @media (max-width: 900px) { .topics, .outs, .row, .refs { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header><h1>Podcast → <b>Shorts</b> Studio</h1><div id="env"></div></header>
+<main>
+  <div class="steps" id="steps"></div>
+
+  <section id="s-new">
+    <h2>1. Source et références</h2>
+    <div class="row">
+      <div>
+        <label>Lien de la vidéo longue (YouTube, Vimeo, lien direct…)</label>
+        <input type="text" id="url" placeholder="https://…">
+        <label>… ou fichier vidéo</label>
+        <input type="file" id="video" accept="video/*">
+        <label>Langue (optionnel, ex. fr, en — sinon détection automatique)</label>
+        <input type="text" id="lang" placeholder="fr">
+      </div>
+      <div>
+        <label>Références de montage (3 à 4 vidéos ou images)</label>
+        <input type="file" id="refs" multiple accept="video/*,image/*">
+        <label>Musique de fond (optionnel, uniquement si vous en avez les droits)</label>
+        <input type="file" id="music" accept="audio/*">
+        <label>Instructions particulières (optionnel)</label>
+        <textarea id="instr" placeholder="Ex. : privilégier les conseils pratiques ; pas de musique…"></textarea>
+      </div>
+    </div>
+    <p><button id="go">Lancer l'analyse</button> <span id="newerr" class="err"></span></p>
+    <p class="chk">Projet existant : <input type="text" id="pidin" style="width:260px" placeholder="identifiant"> <button class="sec" id="open">Ouvrir</button></p>
+  </section>
+
+  <section id="s-progress" class="hidden">
+    <h2 id="ptitle">Traitement</h2>
+    <div class="bar"><i id="pbar"></i></div>
+    <div class="log" id="log"></div>
+    <div class="err" id="perr"></div>
+  </section>
+
+  <section id="s-refs" class="hidden">
+    <h2>Direction artistique tirée des références</h2>
+    <div id="principles"></div>
+    <div class="refs" id="refgrid"></div>
+  </section>
+
+  <section id="s-review" class="hidden">
+    <h2>2. Les 3 sujets sélectionnés — à valider</h2>
+    <p class="chk" id="selnote"></p>
+    <div class="topics" id="topics"></div>
+    <p style="margin-top:16px"><button id="validate">Valider ces passages et lancer le montage</button> <span id="reverr" class="err"></span></p>
+  </section>
+
+  <section id="s-out" class="hidden">
+    <h2>3. Résultats</h2>
+    <p><a id="zip" href="#">Télécharger le dossier complet (.zip)</a> · <a id="report" href="#" target="_blank">Rapport de montage</a></p>
+    <div class="outs" id="outs"></div>
+  </section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+let PID = new URLSearchParams(location.search).get('p');
+let state = null, timer = null, edits = null;
+const fmt = s => { s = Math.max(0, s); const m = Math.floor(s / 60), r = (s % 60).toFixed(1).padStart(4, '0'); return `${m}:${r}`; };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+fetch('/api/info').then(r => r.json()).then(i => {
+  $('#env').textContent = `Whisper « ${i.whisper_model} » · ` + (i.llm ? `sélection éditoriale : Claude (${i.llm_model})` : 'sans clé Claude : sélection heuristique');
+});
+
+$('#go').onclick = async () => {
+  $('#newerr').textContent = '';
+  const fd = new FormData();
+  fd.append('url', $('#url').value); fd.append('instructions', $('#instr').value); fd.append('language', $('#lang').value.trim());
+  if ($('#video').files[0]) fd.append('video', $('#video').files[0]);
+  const refs = [...$('#refs').files];
+  if (refs.length > 4) return $('#newerr').textContent = '4 références maximum.';
+  $('#go').disabled = true;
+  try {
+    let r = await fetch('/api/projects', {method: 'POST', body: fd});
+    if (!r.ok) throw new Error((await r.json()).detail);
+    PID = (await r.json()).id;
+    if (refs.length) {
+      const f2 = new FormData(); refs.forEach(f => f2.append('files', f));
+      r = await fetch(`/api/projects/${PID}/references`, {method: 'POST', body: f2});
+      if (!r.ok) throw new Error((await r.json()).detail);
+    }
+    if ($('#music').files[0]) {
+      const f3 = new FormData(); f3.append('file', $('#music').files[0]);
+      await fetch(`/api/projects/${PID}/music`, {method: 'POST', body: f3});
+    }
+    await fetch(`/api/projects/${PID}/analyze`, {method: 'POST'});
+    history.replaceState(null, '', '?p=' + PID);
+    poll();
+  } catch (e) { $('#newerr').textContent = e.message; }
+  $('#go').disabled = false;
+};
+$('#open').onclick = () => { PID = $('#pidin').value.trim(); history.replaceState(null, '', '?p=' + PID); poll(); };
+
+async function poll() {
+  clearTimeout(timer);
+  const r = await fetch(`/api/projects/${PID}`);
+  if (!r.ok) { $('#newerr').textContent = 'Projet introuvable'; return; }
+  state = await r.json();
+  draw();
+  if (state.busy || ['analyzing', 'rendering'].includes(state.status)) timer = setTimeout(poll, 1500);
+}
+
+function draw() {
+  const st = state;
+  const steps = ['Source', 'Analyse', 'Validation', 'Montage', 'Résultats'];
+  const cur = {created: 0, analyzing: 1, analyzed: 2, rendering: 3, done: 4, error: -1}[st.status];
+  $('#steps').innerHTML = steps.map((s, k) => `<span class="${k === cur ? 'on' : ''}">${k + 1}. ${s}</span>`).join('');
+  $('#s-progress').classList.remove('hidden');
+  $('#ptitle').textContent = `Projet ${st.id} — ${st.status}`;
+  $('#pbar').style.width = (100 * (st.progress || 0)) + '%';
+  $('#log').textContent = st.log.map(l => '• ' + l.msg).join('\n');
+  $('#log').scrollTop = 1e6;
+  $('#perr').textContent = st.error || '';
+  if (st.style) drawRefs(st);
+  if (st.topics && ['analyzed', 'done', 'error'].includes(st.status) && !st.busy) drawReview(st);
+  if (st.outputs) drawOutputs(st);
+}
+
+function drawRefs(st) {
+  $('#s-refs').classList.remove('hidden');
+  const p = st.style.palette;
+  $('#principles').innerHTML = `<p>Accent <span class="sw" style="background:${p.accent}"></span>${p.accent} · secondaire <span class="sw" style="background:${p.accent2}"></span>${p.accent2}</p><ul>` +
+    st.style.principles.map(x => `<li>${esc(x)}</li>`).join('') + '</ul>';
+  $('#refgrid').innerHTML = st.reference_analysis.map(r => `<div><b>${esc(r.name)}</b><br>
+    <small class="chk">${r.kind === 'video' ? `plan moyen ${r.avg_shot_sec}s · ${r.cuts_per_min} coupes/min · zoom-in ${Math.round(100*r.zoom_in_ratio)}% · plans sans visage ${Math.round(100*r.broll_ratio)}%` : 'image'}
+    · ${r.palette.map(h => `<span class="sw" style="background:${h}"></span>`).join('')}
+    ${r.captions && r.captions.detected ? `<br>texte détecté : « ${esc(r.captions.sample_text)} »` : ''}</small>
+    ${r.sheet ? `<img src="${r.sheet}" alt="">` : ''}</div>`).join('');
+}
+
+function drawReview(st) {
+  $('#s-review').classList.remove('hidden');
+  $('#selnote').textContent = st.selection_note || '';
+  if (!edits || edits.pid !== st.id) edits = {pid: st.id, items: st.topics.map(t => ({candidate_id: t.candidate_id, end_sentence: t.s1, title: t.title}))};
+  const cands = Object.fromEntries(st.candidates.map(c => [c.id, c]));
+  const byCand = Object.fromEntries([...st.topics, ...(st.alternates || [])].map(t => [t.candidate_id, t]));
+  $('#topics').innerHTML = edits.items.map((e, k) => {
+    const c = cands[e.candidate_id], t = byCand[e.candidate_id] || {};
+    const end = c.ends.find(x => x.id === e.end_sentence) || c.ends[c.ends.length - 1];
+    return `<div class="topic">
+      <div class="n">SHORT ${k + 1}</div>
+      <label>Sujet (échange question → réponse)</label>
+      <select data-k="${k}" class="cand">${st.candidates.map(x => `<option value="${x.id}" ${x.id === c.id ? 'selected' : ''}>${fmt(x.start)} · ${esc(x.question.slice(-70))}${x.score != null ? ' · score ' + x.score.toFixed(2) : ''}</option>`).join('')}</select>
+      <label>Titre provisoire</label><input type="text" class="title" data-k="${k}" value="${esc(e.title || t.title || '')}">
+      <div class="q">« ${esc(c.question)} »</div>
+      <small><b>Résumé :</b> ${esc(t.summary || '—')}</small>
+      <small><b>Pourquoi :</b> ${esc(t.reason || 'choix manuel')}</small>
+      <label>Fin de la réponse (phrase complète)</label>
+      <select data-k="${k}" class="end">${c.ends.map(x => `<option value="${x.id}" ${x.id === end.id ? 'selected' : ''}>${fmt(x.t)} · …${esc(x.text)}</option>`).join('')}</select>
+      <small>Minutage : <b>${fmt(c.start)} → ${fmt(end.t)}</b> (${(end.t - c.start).toFixed(1)} s)</small>
+      ${st.source_url ? `<video controls preload="none" src="${st.source_url}#t=${c.start.toFixed(2)},${end.t.toFixed(2)}"></video>` : ''}
+    </div>`;
+  }).join('');
+  document.querySelectorAll('.cand').forEach(s => s.onchange = () => {
+    const k = +s.dataset.k, c = cands[+s.value];
+    edits.items[k] = {candidate_id: c.id, end_sentence: c.ends[c.ends.length - 1].id, title: (byCand[c.id] || {}).title || ''};
+    drawReview(state);
+  });
+  document.querySelectorAll('.end').forEach(s => s.onchange = () => { edits.items[+s.dataset.k].end_sentence = +s.value; drawReview(state); });
+  document.querySelectorAll('.title').forEach(i => i.oninput = () => { edits.items[+i.dataset.k].title = i.value; });
+  $('#validate').disabled = st.busy || st.status === 'rendering';
+}
+
+$('#validate').onclick = async () => {
+  $('#reverr').textContent = '';
+  let r = await fetch(`/api/projects/${PID}/topics`, {method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(edits.items)});
+  if (!r.ok) return $('#reverr').textContent = (await r.json()).detail;
+  r = await fetch(`/api/projects/${PID}/render`, {method: 'POST'});
+  if (!r.ok) return $('#reverr').textContent = (await r.json()).detail;
+  poll();
+};
+
+function drawOutputs(st) {
+  $('#s-out').classList.remove('hidden');
+  $('#zip').href = st.zip; $('#report').href = st.report;
+  const ck = (b, l) => `<span class="${b ? 'ok' : 'ko'}">${b ? '✔' : '✘'} ${l}</span>`;
+  $('#outs').innerHTML = st.outputs.map(o => `<div>
+    <b>${o.name}</b> — ${esc(o.title)}
+    <video controls preload="metadata" poster="${o.thumb}" src="${o.video}"></video>
+    <p><a href="${o.video}" download>Télécharger MP4</a> · <a href="${o.thumb}" download>Miniature</a></p>
+    <div class="chk">${ck(o.checks.resolution_1080x1920, '1080×1920')} ${ck(o.checks.codec_h264, 'H.264')} ${ck(o.checks.audio_aac, 'AAC')}
+      ${ck(o.checks.av_sync_ok, 'sync A/V')} ${ck(o.checks.no_black_frames, 'sans écran noir')} ${ck(o.qa.face_overlap_frames === 0, 'visages dégagés')}
+      <br>${o.cues.length} animation(s) : ${o.cues.map(c => `${c.t0.toFixed(1)}s ${esc(c.label)}`).join(' · ')}</div>
+  </div>`).join('');
+}
+
+if (PID) poll();
+</script>
+</body>
+</html>

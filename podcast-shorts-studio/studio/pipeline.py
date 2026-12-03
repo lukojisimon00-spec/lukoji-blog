@@ -86,7 +86,10 @@ class Project:
                 self.say(f"Transcription intégrale (Whisper « {config.WHISPER_MODEL} »)…", 0.06, "transcribe")
                 tr = transcribe.transcribe(self.f("media/audio16k.wav"), st.get("language"),
                                            progress=lambda p: self.update(progress=round(0.06 + 0.5 * p, 3)))
-                self.say(f"{len(tr['words'])} mots transcrits (langue : {tr['language']}).", 0.56)
+                from .speakers import load_wav
+                n_fix = transcribe.refine_onsets(tr["words"], load_wav(self.f("media/audio16k.wav")))
+                self.say(f"{len(tr['words'])} mots transcrits (langue : {tr['language']}) ; "
+                         f"{n_fix} débuts de mots recalés sur la voix.", 0.56)
                 self.say("Séparation des voix (qui parle quand)…", 0.57, "speakers")
                 tr["diarization"] = speakers.diarize(self.f("media/audio16k.wav"), tr["words"])
                 tr["sentences"] = transcribe.build_sentences(tr["words"])
@@ -148,9 +151,11 @@ class Project:
                 "title": (ch.get("title") or base.get("title") or selection._short_title(d["question"])).strip(),
                 "question": d["question"], "start": d["start"], "end": d["end"],
                 "duration": round(d["end"] - d["start"], 2),
-                "summary": base.get("summary", "Choisi manuellement."),
-                "reason": base.get("reason", "Choisi manuellement par l'utilisateur."),
-                "method": base.get("method", "manuel"),
+                "summary": ch.get("summary") or base.get("summary", "Choisi manuellement."),
+                "reason": ch.get("reason") or base.get("reason", "Choisi manuellement par l'utilisateur."),
+                "alt_titles": ch.get("alt_titles") or base.get("alt_titles", []),
+                "hook_words": ch.get("hook_words") or base.get("hook_words", ""),
+                "method": ch.get("method") or base.get("method", "manuel"),
             })
         spans = sorted((t["start"], t["end"]) for t in topics)
         for a, b in zip(spans, spans[1:]):
@@ -191,6 +196,12 @@ class Project:
                 self.say(f"{name} : plan d'animations synchronisées…", base_p + 0.08)
                 cue_list = cues_mod.plan_cues(clip_words, topic["start"] - 0.15, style["graphics_density"],
                                               st.get("instructions", ""))
+                extra = read_json(self.f(f"cues_extra/{name}.json"), [])
+                if extra:
+                    found = cues_mod.anchor_extra(extra, clip_words)
+                    self.say(f"{name} : {len(found)}/{len(extra)} animation(s) dirigée(s) ancrée(s) sur la parole.")
+                    cue_list = cues_mod.schedule(cue_list + found, clip_words, topic["start"] - 0.15,
+                                                 style["graphics_density"])
                 emph = set()
                 for cu in cue_list:
                     emph.update(range(cu["w0"], cu["w1"] + 1))

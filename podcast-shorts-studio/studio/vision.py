@@ -12,7 +12,6 @@ from __future__ import annotations
 
 import logging
 import subprocess
-from pathlib import Path
 
 import cv2
 import numpy as np
@@ -148,6 +147,11 @@ class MouthMeter:
         except Exception as e:
             log.warning("face landmarker unavailable: %s", e)
 
+    def close(self):
+        if self.ok:
+            self.lm.close()
+            self.ok = False
+
     def __call__(self, img, box) -> float | None:
         if not self.ok:
             return None
@@ -187,13 +191,15 @@ def analyze_clip(video: str, start: float, end: float, src_fps: float, words: li
         # sharpness for thumbnail choice
         sharp = float(cv2.Laplacian(cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY), cv2.CV_64F).var())
         samples.append({"t": round(t, 3), "faces": faces, "sharp": round(sharp, 1)})
+    mouth_ok = mouth.ok
+    mouth.close()  # release MediaPipe resources now (avoids noisy teardown at interpreter exit)
     shots = _build_shots(samples, cuts, dur)
     _track(samples, shots)
     _speaking(samples)
     spk_side = _map_speakers(samples, words, start)
     _choose_layouts(samples, shots, words, start, spk_side, frame_shape)
     return {"start": start, "end": end, "duration": dur, "cuts": cuts, "samples": samples, "shots": shots,
-            "speaker_side": spk_side, "detector": det.kind, "mouth_meter": mouth.ok,
+            "speaker_side": spk_side, "detector": det.kind, "mouth_meter": mouth_ok,
             "aspect": frame_shape[1] / frame_shape[0] if frame_shape else 16 / 9}
 
 
