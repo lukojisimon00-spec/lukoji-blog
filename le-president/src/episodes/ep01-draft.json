@@ -1,0 +1,4240 @@
+{
+ "id": "ep01-draft",
+ "title": "LE PRÉSIDENT · Mobutu · épisode 1 (brouillon auto)",
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "duration": 140.64,
+ "audio": {
+  "vo": "vo_ep01-draft.wav",
+  "bed": "bed_ep01-draft.wav",
+  "bedVolume": 0.5
+ },
+ "sentences": [
+  {
+   "t0": 0.0,
+   "t1": 1.48,
+   "text": "Imagine-toi un instant."
+  },
+  {
+   "t0": 1.48,
+   "t1": 5.68,
+   "text": "Tu as dirigé un immense pays pendant plus de trente ans."
+  },
+  {
+   "t0": 5.68,
+   "t1": 12.71,
+   "text": "Tu as ton armée, tes généraux, tes palais, tes portraits dans les rues et ton nom dans toutes les institutions."
+  },
+  {
+   "t0": 12.71,
+   "t1": 15.83,
+   "text": "Pendant longtemps, personne n'imagine ton départ."
+  },
+  {
+   "t0": 15.83,
+   "t1": 19.36,
+   "text": "Pourtant, un jour, tu dois quitter ton propre pays."
+  },
+  {
+   "t0": 19.36,
+   "t1": 20.81,
+   "text": "Tu abandonnes ton palais."
+  },
+  {
+   "t0": 20.81,
+   "t1": 21.92,
+   "text": "Tu prends l'avion."
+  },
+  {
+   "t0": 21.92,
+   "t1": 24.7,
+   "text": "Et cette fois, tu ne pars pas en voyage officiel."
+  },
+  {
+   "t0": 24.7,
+   "t1": 27.9,
+   "text": "Tu pars parce que ton pouvoir vient de s'effondrer."
+  },
+  {
+   "t0": 27.9,
+   "t1": 30.7,
+   "text": "Tu t'appelles Mobutu Sese Seko."
+  },
+  {
+   "t0": 30.7,
+   "t1": 34.2,
+   "text": "Tu es l'homme qui dirige le Zaïre pendant trente-deux ans."
+  },
+  {
+   "t0": 34.2,
+   "t1": 39.92,
+   "text": "Mais avant les uniformes, les lunettes noires et la toque en peau de léopard, tu n'es qu'un enfant."
+  },
+  {
+   "t0": 39.92,
+   "t1": 42.74,
+   "text": "Nous sommes le 14 octobre 1930."
+  },
+  {
+   "t0": 42.74,
+   "t1": 46.63,
+   "text": "Tu nais à Lisala, dans le Congo belge, au bord du fleuve Congo."
+  },
+  {
+   "t0": 46.63,
+   "t1": 49.97,
+   "text": "Tu portes alors le prénom de Joseph-Désiré Mobutu."
+  },
+  {
+   "t0": 49.97,
+   "t1": 53.95,
+   "text": "Ton père, Albéric Gbemani, travaille comme cuisinier."
+  },
+  {
+   "t0": 53.95,
+   "t1": 58.85,
+   "text": "Ta mère, connue sous le nom de Mama Yemo, occupe une place importante dans ta vie."
+  },
+  {
+   "t0": 58.85,
+   "t1": 62.13,
+   "text": "Ton enfance ne ressemble pas à celle d'un futur chef d'État."
+  },
+  {
+   "t0": 62.13,
+   "t1": 64.96,
+   "text": "Tu grandis dans un territoire dominé par la Belgique."
+  },
+  {
+   "t0": 64.96,
+   "t1": 67.31,
+   "text": "Les décisions importantes viennent de loin."
+  },
+  {
+   "t0": 67.31,
+   "t1": 69.88,
+   "text": "Les Européens occupent les postes les plus élevés."
+  },
+  {
+   "t0": 69.88,
+   "t1": 73.87,
+   "text": "Les Congolais vivent sous un système colonial qui contrôle leur quotidien."
+  },
+  {
+   "t0": 73.87,
+   "t1": 77.39,
+   "text": "Puis, alors que tu as environ huit ans, ton père meurt."
+  },
+  {
+   "t0": 77.39,
+   "t1": 79.14,
+   "text": "Ta vie familiale change."
+  },
+  {
+   "t0": 79.14,
+   "t1": 82.14,
+   "text": "Tu grandis auprès de ta mère et d'autres membres de ta famille."
+  },
+  {
+   "t0": 82.14,
+   "t1": 85.71,
+   "text": "Tu découvres très tôt que la vie ne te donne pas toujours ce que tu attends."
+  },
+  {
+   "t0": 85.71,
+   "t1": 89.24,
+   "text": "Tu fréquentes des établissements scolaires dirigés par des missionnaires catholiques."
+  },
+  {
+   "t0": 89.24,
+   "t1": 90.56,
+   "text": "Tu apprends le français."
+  },
+  {
+   "t0": 90.56,
+   "t1": 93.89,
+   "text": "Tu découvres la discipline religieuse et l'autorité coloniale."
+  },
+  {
+   "t0": 93.89,
+   "t1": 95.97,
+   "text": "Mais tu n'es pas un élève tranquille."
+  },
+  {
+   "t0": 95.97,
+   "t1": 97.16,
+   "text": "Tu es turbulent."
+  },
+  {
+   "t0": 97.16,
+   "t1": 98.78,
+   "text": "Tu contestes les règles."
+  },
+  {
+   "t0": 98.78,
+   "t1": 102.38,
+   "text": "Tu supportes difficilement qu'on décide toujours à ta place."
+  },
+  {
+   "t0": 102.38,
+   "t1": 107.19,
+   "text": "En 1949, une fugue jusqu'à Léopoldville bouleverse ton parcours scolaire."
+  },
+  {
+   "t0": 107.19,
+   "t1": 109.31,
+   "text": "Tu es renvoyé de ton établissement."
+  },
+  {
+   "t0": 109.31,
+   "t1": 110.69,
+   "text": "La sanction est lourde."
+  },
+  {
+   "t0": 110.69,
+   "t1": 114.23,
+   "text": "Tu es enrôlé dans la Force publique, l'armée coloniale belge."
+  },
+  {
+   "t0": 114.23,
+   "t1": 116.16,
+   "text": "Tu as à peine dix-neuf ans."
+  },
+  {
+   "t0": 116.16,
+   "t1": 118.41,
+   "text": "Tu ne choisis pas vraiment cette nouvelle vie."
+  },
+  {
+   "t0": 118.41,
+   "t1": 127.49,
+   "text": "Pourtant, tu vas y apprendre quelque chose qui changera ton destin : la discipline militaire, les rapports de force et le fonctionnement d'une institution armée."
+  },
+  {
+   "t0": 127.49,
+   "t1": 131.17,
+   "text": "En 1950, tu entres officiellement dans cette armée."
+  },
+  {
+   "t0": 131.17,
+   "t1": 133.11,
+   "text": "Tu commences au bas de l'échelle."
+  },
+  {
+   "t0": 133.11,
+   "t1": 135.88,
+   "text": "Tu travailles notamment comme comptable et secrétaire."
+  },
+  {
+   "t0": 135.88,
+   "t1": 137.6,
+   "text": "Tu observes les officiers."
+  },
+  {
+   "t0": 137.6,
+   "t1": 140.04,
+   "text": "Tu comprends les habitudes de la hiérarchie."
+  }
+ ],
+ "shots": [
+  {
+   "id": "000a-medium",
+   "from": 0.0,
+   "to": 1.48,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.5,
+   "camera": [
+    [
+     0.0,
+     1450,
+     640.4,
+     2.09
+    ],
+    [
+     1.48,
+     1430,
+     630.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       0.37,
+       0.26
+      ],
+      [
+       0.89,
+       -0.22
+      ]
+     ],
+     "look": [
+      [
+       0.3,
+       0.46
+      ],
+      [
+       0.81,
+       -0.39
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       0.15,
+       "surprised"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "001a-medium",
+   "from": 1.48,
+   "to": 5.68,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.5,
+   "camera": [
+    [
+     1.48,
+     1450,
+     640.4,
+     2.09
+    ],
+    [
+     5.68,
+     1430,
+     630.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       2.53,
+       0.26
+      ],
+      [
+       4.0,
+       0.46
+      ]
+     ],
+     "look": [
+      [
+       2.32,
+       0.46
+      ],
+      [
+       3.79,
+       0.83
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       1.63,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "002a-close",
+   "from": 5.68,
+   "to": 9.2,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.35,
+   "camera": [
+    [
+     5.68,
+     1430,
+     531.65,
+     4.4
+    ],
+    [
+     9.2,
+     1436,
+     535.65,
+     4.75
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       6.56,
+       -0.26
+      ],
+      [
+       7.79,
+       -0.25
+      ]
+     ],
+     "look": [
+      [
+       6.38,
+       -0.47
+      ],
+      [
+       7.61,
+       -0.44
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       5.83,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "002b-medium",
+   "from": 9.2,
+   "to": 12.71,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.5,
+   "camera": [
+    [
+     9.2,
+     1450,
+     640.4,
+     2.09
+    ],
+    [
+     12.71,
+     1430,
+     630.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       10.07,
+       0.28
+      ],
+      [
+       11.3,
+       -0.12
+      ]
+     ],
+     "look": [
+      [
+       9.9,
+       0.51
+      ],
+      [
+       11.13,
+       -0.21
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       9.35,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "003a-wide",
+   "from": 12.71,
+   "to": 15.83,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.45,
+   "camera": [
+    [
+     12.71,
+     1260,
+     560,
+     1.0
+    ],
+    [
+     15.83,
+     1140,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       13.49,
+       0.11
+      ],
+      [
+       14.58,
+       -0.27
+      ]
+     ],
+     "look": [
+      [
+       13.33,
+       0.19
+      ],
+      [
+       14.43,
+       -0.48
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       12.86,
+       "surprised"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 620,
+     "y": 965,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "id": "004a-close",
+   "from": 15.83,
+   "to": 19.36,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.35,
+   "camera": [
+    [
+     15.83,
+     1430,
+     531.65,
+     4.4
+    ],
+    [
+     19.36,
+     1436,
+     535.65,
+     4.75
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       16.71,
+       0.31
+      ],
+      [
+       17.95,
+       -0.2
+      ]
+     ],
+     "look": [
+      [
+       16.54,
+       0.55
+      ],
+      [
+       17.77,
+       -0.35
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       15.98,
+       "sad"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "005a-medium",
+   "from": 19.36,
+   "to": 20.81,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.5,
+   "camera": [
+    [
+     19.36,
+     1450,
+     640.4,
+     2.09
+    ],
+    [
+     20.81,
+     1430,
+     630.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       19.72,
+       -0.04
+      ],
+      [
+       20.23,
+       -0.12
+      ]
+     ],
+     "look": [
+      [
+       19.65,
+       -0.07
+      ],
+      [
+       20.16,
+       -0.22
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       19.51,
+       "sad"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "006a-close",
+   "from": 20.81,
+   "to": 21.92,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.35,
+   "camera": [
+    [
+     20.81,
+     1430,
+     531.65,
+     4.4
+    ],
+    [
+     21.92,
+     1436,
+     535.65,
+     4.75
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       21.09,
+       -0.24
+      ],
+      [
+       21.48,
+       -0.24
+      ]
+     ],
+     "look": [
+      [
+       21.03,
+       -0.44
+      ],
+      [
+       21.42,
+       -0.44
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       20.96,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "007a-medium",
+   "from": 21.92,
+   "to": 24.7,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.5,
+   "camera": [
+    [
+     21.92,
+     1450,
+     640.4,
+     2.09
+    ],
+    [
+     24.7,
+     1430,
+     630.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       22.62,
+       0.26
+      ],
+      [
+       23.59,
+       0.22
+      ]
+     ],
+     "look": [
+      [
+       22.48,
+       0.47
+      ],
+      [
+       23.45,
+       0.39
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       22.07,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "008a-wide",
+   "from": 24.7,
+   "to": 27.9,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.45,
+   "camera": [
+    [
+     24.7,
+     1260,
+     560,
+     1.0
+    ],
+    [
+     27.9,
+     1140,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1430,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       25.5,
+       0.18
+      ],
+      [
+       26.62,
+       0.41
+      ]
+     ],
+     "look": [
+      [
+       25.34,
+       0.33
+      ],
+      [
+       26.46,
+       0.75
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       24.85,
+       "sad"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 11
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": -10
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 620,
+     "y": 965,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "id": "009a-wide",
+   "from": 27.9,
+   "to": 30.7,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.45,
+   "camera": [
+    [
+     27.9,
+     1260,
+     560,
+     1.0
+    ],
+    [
+     30.7,
+     1140,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": [
+      [
+       27.9,
+       1550
+      ],
+      [
+       30.3,
+       1250,
+       "out"
+      ]
+     ],
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "action": "walk",
+     "move": [
+      [
+       29.9,
+       1
+      ],
+      [
+       30.4,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       28.6,
+       0.3
+      ],
+      [
+       29.58,
+       -0.04
+      ]
+     ],
+     "look": [
+      [
+       28.46,
+       0.54
+      ],
+      [
+       29.44,
+       -0.07
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       28.05,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 12
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "KINSHASA · 1997",
+     "at": 28.1
+    },
+    {
+     "type": "name",
+     "text": "MOBUTU SESE SEKO",
+     "at": 28.35,
+     "sub": "(c'est toi)",
+     "actor": 0,
+     "head": 1.16
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 620,
+     "y": 965,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "id": "010a-medium",
+   "from": 30.7,
+   "to": 34.2,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.5,
+   "camera": [
+    [
+     30.7,
+     1270,
+     640.4,
+     2.09
+    ],
+    [
+     34.2,
+     1250,
+     630.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1250,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       31.57,
+       0.35
+      ],
+      [
+       32.8,
+       0.25
+      ]
+     ],
+     "look": [
+      [
+       31.4,
+       0.63
+      ],
+      [
+       32.62,
+       0.45
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       30.85,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 12
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "ZAÏRE",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "011a-close",
+   "from": 34.2,
+   "to": 37.06,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.35,
+   "camera": [
+    [
+     34.2,
+     1250,
+     531.65,
+     4.4
+    ],
+    [
+     37.06,
+     1256,
+     535.65,
+     4.75
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1250,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       34.92,
+       0.1
+      ],
+      [
+       35.92,
+       -0.15
+      ]
+     ],
+     "look": [
+      [
+       34.77,
+       0.18
+      ],
+      [
+       35.77,
+       -0.27
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       34.35,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 12
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "ZAÏRE",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "011b-medium",
+   "from": 37.06,
+   "to": 39.92,
+   "set": "palace",
+   "grade": 0.9,
+   "shake": 0.5,
+   "camera": [
+    [
+     37.06,
+     1270,
+     640.4,
+     2.09
+    ],
+    [
+     39.92,
+     1250,
+     630.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-old",
+     "x": 1250,
+     "y": 1010,
+     "height": 560,
+     "facing": -1,
+     "turn": [
+      [
+       37.78,
+       0.19
+      ],
+      [
+       38.78,
+       -0.23
+      ]
+     ],
+     "look": [
+      [
+       37.63,
+       0.35
+      ],
+      [
+       38.63,
+       -0.41
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       37.21,
+       "stern"
+      ]
+     ],
+     "arms": "cane",
+     "seed": 12
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "ZAÏRE",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "012a-wide",
+   "from": 39.92,
+   "to": 42.74,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     39.92,
+     2250,
+     560,
+     1.0
+    ],
+    [
+     42.74,
+     2370,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": [
+      [
+       39.92,
+       2150
+      ],
+      [
+       42.32,
+       2450,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       41.92,
+       1
+      ],
+      [
+       42.42,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       40.62,
+       -0.17
+      ],
+      [
+       41.61,
+       -0.23
+      ]
+     ],
+     "look": [
+      [
+       40.48,
+       -0.3
+      ],
+      [
+       41.47,
+       -0.42
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       40.07,
+       "happy"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 13
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": 40.12
+    },
+    {
+     "type": "date",
+     "text": "14 OCTOBRE 1930",
+     "at": 40.12,
+     "out": 42.64
+    }
+   ]
+  },
+  {
+   "id": "013a-medium",
+   "from": 42.74,
+   "to": 46.63,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     42.74,
+     2430,
+     657.8,
+     2.79
+    ],
+    [
+     46.63,
+     2450,
+     647.8,
+     3.06
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 2450,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       43.71,
+       -0.18
+      ],
+      [
+       45.07,
+       0.0
+      ]
+     ],
+     "look": [
+      [
+       43.52,
+       -0.33
+      ],
+      [
+       44.88,
+       0.01
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       42.89,
+       "happy"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 13
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "014a-close",
+   "from": 46.63,
+   "to": 49.97,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     46.63,
+     2450,
+     622.18,
+     3.21
+    ],
+    [
+     49.97,
+     2456,
+     626.18,
+     3.47
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 2450,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       47.47,
+       -0.1
+      ],
+      [
+       48.63,
+       0.39
+      ]
+     ],
+     "look": [
+      [
+       47.3,
+       -0.18
+      ],
+      [
+       48.47,
+       0.7
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       46.78,
+       "happy"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 13
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    },
+    {
+     "type": "name",
+     "text": "JOSEPH-DÉSIRÉ",
+     "at": 47.08,
+     "sub": "Mobutu",
+     "actor": 0,
+     "head": 1.05
+    }
+   ]
+  },
+  {
+   "id": "015a-wide",
+   "from": 49.97,
+   "to": 53.95,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     49.97,
+     500,
+     560,
+     1.0
+    ],
+    [
+     53.95,
+     620,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": [
+      [
+       49.97,
+       400
+      ],
+      [
+       52.37,
+       700,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       51.97,
+       1
+      ],
+      [
+       52.47,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       50.27,
+       0.45
+      ]
+     ],
+     "look": [
+      [
+       50.27,
+       0.9
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       50.12,
+       "happy"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 14
+    },
+    {
+     "model": "father",
+     "x": 1030,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": [
+      [
+       0,
+       "none"
+      ],
+      [
+       50.27,
+       "wave"
+      ],
+      [
+       51.97,
+       "none"
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       50.17,
+       "happy"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": 50.17
+    },
+    {
+     "type": "name",
+     "text": "ALBÉRIC GBEMANI",
+     "at": 50.42,
+     "sub": "ton père",
+     "actor": 1,
+     "head": 1.1
+    }
+   ]
+  },
+  {
+   "id": "016a-wide",
+   "from": 53.95,
+   "to": 56.4,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     53.95,
+     2440,
+     560,
+     1.0
+    ],
+    [
+     56.4,
+     2440,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": [
+      [
+       53.95,
+       2600
+      ],
+      [
+       56.1,
+       2900,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       55.7,
+       1
+      ],
+      [
+       56.2,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       54.25,
+       0.45
+      ]
+     ],
+     "look": [
+      [
+       54.25,
+       0.9
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       54.1,
+       "happy"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 15
+    },
+    {
+     "model": "mama-yemo",
+     "x": 3230,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": [
+      [
+       0,
+       "none"
+      ],
+      [
+       54.25,
+       "wave"
+      ],
+      [
+       55.95,
+       "none"
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       54.15,
+       "happy"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": 54.15
+    },
+    {
+     "type": "name",
+     "text": "MAMA YEMO",
+     "at": 54.4,
+     "sub": "ta mère",
+     "actor": 1,
+     "head": 1.22
+    }
+   ]
+  },
+  {
+   "id": "016b-medium",
+   "from": 56.4,
+   "to": 58.85,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     56.4,
+     3080,
+     691.4,
+     1.71
+    ],
+    [
+     58.85,
+     3080,
+     683.0,
+     1.85
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 2900,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       56.7,
+       0.45
+      ]
+     ],
+     "look": [
+      [
+       56.7,
+       0.9
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       56.55,
+       "happy"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 15
+    },
+    {
+     "model": "mama-yemo",
+     "x": 3230,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": [
+      [
+       0,
+       "none"
+      ],
+      [
+       56.7,
+       "wave"
+      ],
+      [
+       58.4,
+       "none"
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       56.6,
+       "happy"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "017a-close",
+   "from": 58.85,
+   "to": 62.13,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     58.85,
+     3080,
+     691.4,
+     1.71
+    ],
+    [
+     62.13,
+     3080,
+     683.0,
+     1.85
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 2900,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       59.67,
+       0.17
+      ],
+      [
+       60.82,
+       0.04
+      ]
+     ],
+     "look": [
+      [
+       59.51,
+       0.31
+      ],
+      [
+       60.65,
+       0.07
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       59.0,
+       "happy"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 15
+    },
+    {
+     "model": "mama-yemo",
+     "x": 3230,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": "none",
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       59.05,
+       "happy"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "018a-wide",
+   "from": 62.13,
+   "to": 64.96,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     62.13,
+     800,
+     560,
+     1.0
+    ],
+    [
+     64.96,
+     920,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": [
+      [
+       62.13,
+       700
+      ],
+      [
+       64.53,
+       1000,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       64.13,
+       1
+      ],
+      [
+       64.63,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       62.84,
+       -0.31
+      ],
+      [
+       63.83,
+       -0.2
+      ]
+     ],
+     "look": [
+      [
+       62.7,
+       -0.55
+      ],
+      [
+       63.69,
+       -0.36
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       62.28,
+       "stern"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 16
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": 62.33
+    }
+   ]
+  },
+  {
+   "id": "019a-medium",
+   "from": 64.96,
+   "to": 67.31,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     64.96,
+     980,
+     657.8,
+     2.79
+    ],
+    [
+     67.31,
+     1000,
+     647.8,
+     3.06
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 1000,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       65.55,
+       -0.0
+      ],
+      [
+       66.37,
+       0.3
+      ]
+     ],
+     "look": [
+      [
+       65.43,
+       -0.01
+      ],
+      [
+       66.25,
+       0.53
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       65.11,
+       "pensive"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 16
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "020a-close",
+   "from": 67.31,
+   "to": 69.88,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     67.31,
+     1000,
+     622.18,
+     3.21
+    ],
+    [
+     69.88,
+     1006,
+     626.18,
+     3.47
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 1000,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       67.95,
+       -0.36
+      ],
+      [
+       68.85,
+       -0.3
+      ]
+     ],
+     "look": [
+      [
+       67.82,
+       -0.65
+      ],
+      [
+       68.72,
+       -0.53
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       67.46,
+       "pensive"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 16
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "021a-medium",
+   "from": 69.88,
+   "to": 73.87,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     69.88,
+     980,
+     657.8,
+     2.79
+    ],
+    [
+     73.87,
+     1000,
+     647.8,
+     3.06
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 1000,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       70.88,
+       0.32
+      ],
+      [
+       72.27,
+       0.12
+      ]
+     ],
+     "look": [
+      [
+       70.68,
+       0.58
+      ],
+      [
+       72.07,
+       0.21
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       70.03,
+       "stern"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 16
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "022a-wide",
+   "from": 73.87,
+   "to": 77.39,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     73.87,
+     1550,
+     560,
+     1.0
+    ],
+    [
+     77.39,
+     1670,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": [
+      [
+       73.87,
+       1450
+      ],
+      [
+       76.27,
+       1750,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       75.87,
+       1
+      ],
+      [
+       76.37,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       74.75,
+       -0.09
+      ],
+      [
+       75.98,
+       -0.15
+      ]
+     ],
+     "look": [
+      [
+       74.57,
+       -0.16
+      ],
+      [
+       75.81,
+       -0.28
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       74.02,
+       "sad"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 17
+    },
+    {
+     "model": "mama-yemo",
+     "x": 2080,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": "none",
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       74.07,
+       "sad"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": 74.07
+    }
+   ]
+  },
+  {
+   "id": "023a-medium",
+   "from": 77.39,
+   "to": 79.14,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     77.39,
+     1930,
+     691.4,
+     1.71
+    ],
+    [
+     79.14,
+     1930,
+     683.0,
+     1.85
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 1750,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       77.83,
+       -0.14
+      ],
+      [
+       78.44,
+       0.12
+      ]
+     ],
+     "look": [
+      [
+       77.74,
+       -0.25
+      ],
+      [
+       78.35,
+       0.22
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       77.54,
+       "sad"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 17
+    },
+    {
+     "model": "mama-yemo",
+     "x": 2080,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": "none",
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       77.59,
+       "sad"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "024a-close",
+   "from": 79.14,
+   "to": 82.14,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     79.14,
+     1930,
+     691.4,
+     1.71
+    ],
+    [
+     82.14,
+     1930,
+     683.0,
+     1.85
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 1750,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       79.89,
+       -0.25
+      ],
+      [
+       80.94,
+       0.31
+      ]
+     ],
+     "look": [
+      [
+       79.74,
+       -0.45
+      ],
+      [
+       80.79,
+       0.56
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       79.29,
+       "pensive"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 17
+    },
+    {
+     "model": "mama-yemo",
+     "x": 2080,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": "none",
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       79.34,
+       "happy"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "025a-medium",
+   "from": 82.14,
+   "to": 85.71,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     82.14,
+     1930,
+     691.4,
+     1.71
+    ],
+    [
+     85.71,
+     1930,
+     683.0,
+     1.85
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-child",
+     "x": 1750,
+     "y": 935,
+     "height": 420,
+     "facing": 1,
+     "turn": [
+      [
+       83.03,
+       0.31
+      ],
+      [
+       84.28,
+       0.21
+      ]
+     ],
+     "look": [
+      [
+       82.85,
+       0.56
+      ],
+      [
+       84.1,
+       0.38
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       82.29,
+       "sad"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 17
+    },
+    {
+     "model": "mama-yemo",
+     "x": 2080,
+     "y": 920,
+     "height": 560,
+     "facing": -1,
+     "arms": "rest",
+     "gesture": "none",
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       82.34,
+       "sad"
+      ]
+     ],
+     "turn": 0.25,
+     "look": 0.6,
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ]
+  },
+  {
+   "id": "026a-wide",
+   "from": 85.71,
+   "to": 89.24,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     85.71,
+     2250,
+     560,
+     1.0
+    ],
+    [
+     89.24,
+     2370,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": [
+      [
+       85.71,
+       2150
+      ],
+      [
+       88.11,
+       2450,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       87.71,
+       1
+      ],
+      [
+       88.21,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       86.59,
+       -0.3
+      ],
+      [
+       87.83,
+       0.3
+      ]
+     ],
+     "look": [
+      [
+       86.42,
+       -0.54
+      ],
+      [
+       87.65,
+       0.55
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       85.86,
+       "stern"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 18
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": 85.91
+    }
+   ],
+   "todo": "décor à créer : école de mission"
+  },
+  {
+   "id": "027a-medium",
+   "from": 89.24,
+   "to": 90.56,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     89.24,
+     2430,
+     605.0,
+     2.34
+    ],
+    [
+     90.56,
+     2450,
+     595.0,
+     2.57
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 2450,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       89.57,
+       -0.13
+      ],
+      [
+       90.03,
+       0.2
+      ]
+     ],
+     "look": [
+      [
+       89.5,
+       -0.24
+      ],
+      [
+       89.97,
+       0.36
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       89.39,
+       "pensive"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 18
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : école de mission"
+  },
+  {
+   "id": "028a-close",
+   "from": 90.56,
+   "to": 93.89,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     90.56,
+     2450,
+     520.9,
+     4.05
+    ],
+    [
+     93.89,
+     2456,
+     524.9,
+     4.37
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 2450,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       91.39,
+       0.34
+      ],
+      [
+       92.56,
+       -0.11
+      ]
+     ],
+     "look": [
+      [
+       91.23,
+       0.61
+      ],
+      [
+       92.39,
+       -0.19
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       90.71,
+       "stern"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 18
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : école de mission"
+  },
+  {
+   "id": "029a-medium",
+   "from": 93.89,
+   "to": 95.97,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     93.89,
+     2430,
+     605.0,
+     2.34
+    ],
+    [
+     95.97,
+     2450,
+     595.0,
+     2.57
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 2450,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       94.41,
+       -0.34
+      ],
+      [
+       95.14,
+       -0.25
+      ]
+     ],
+     "look": [
+      [
+       94.31,
+       -0.61
+      ],
+      [
+       95.03,
+       -0.44
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       94.04,
+       "pensive"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 18
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : école de mission"
+  },
+  {
+   "id": "030a-medium",
+   "from": 95.97,
+   "to": 97.16,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     95.97,
+     2430,
+     605.0,
+     2.34
+    ],
+    [
+     97.16,
+     2450,
+     595.0,
+     2.57
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 2450,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       96.27,
+       -0.28
+      ],
+      [
+       96.68,
+       -0.07
+      ]
+     ],
+     "look": [
+      [
+       96.21,
+       -0.5
+      ],
+      [
+       96.62,
+       -0.13
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       96.12,
+       "angry"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 18
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : école de mission"
+  },
+  {
+   "id": "031a-close",
+   "from": 97.16,
+   "to": 98.78,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     97.16,
+     2450,
+     520.9,
+     4.05
+    ],
+    [
+     98.78,
+     2456,
+     524.9,
+     4.37
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 2450,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       97.56,
+       0.13
+      ],
+      [
+       98.13,
+       0.22
+      ]
+     ],
+     "look": [
+      [
+       97.48,
+       0.24
+      ],
+      [
+       98.05,
+       0.4
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       97.31,
+       "angry"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 18
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : école de mission"
+  },
+  {
+   "id": "032a-medium",
+   "from": 98.78,
+   "to": 102.38,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     98.78,
+     2430,
+     605.0,
+     2.34
+    ],
+    [
+     102.38,
+     2450,
+     595.0,
+     2.57
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 2450,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       99.68,
+       0.34
+      ],
+      [
+       100.94,
+       -0.03
+      ]
+     ],
+     "look": [
+      [
+       99.5,
+       0.62
+      ],
+      [
+       100.76,
+       -0.06
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "pensive"
+      ],
+      [
+       98.93,
+       "sad"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 18
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "CONGO BELGE · LISALA",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : école de mission"
+  },
+  {
+   "id": "033a-wide",
+   "from": 102.38,
+   "to": 104.78,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     102.38,
+     500,
+     560,
+     1.0
+    ],
+    [
+     104.78,
+     620,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": [
+      [
+       102.38,
+       400
+      ],
+      [
+       104.48,
+       700,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       104.08,
+       1
+      ],
+      [
+       104.58,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       102.98,
+       -0.12
+      ],
+      [
+       103.82,
+       0.3
+      ]
+     ],
+     "look": [
+      [
+       102.86,
+       -0.22
+      ],
+      [
+       103.7,
+       0.53
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "surprised"
+      ],
+      [
+       102.53,
+       "surprised"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 19
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": 102.58
+    },
+    {
+     "type": "date",
+     "text": "1949",
+     "at": 102.58,
+     "out": 107.09
+    }
+   ],
+   "todo": "décor à créer : Léopoldville 1949"
+  },
+  {
+   "id": "033b-medium",
+   "from": 104.78,
+   "to": 107.19,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     104.78,
+     680,
+     605.0,
+     2.34
+    ],
+    [
+     107.19,
+     700,
+     595.0,
+     2.57
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 700,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       105.39,
+       0.2
+      ],
+      [
+       106.23,
+       -0.12
+      ]
+     ],
+     "look": [
+      [
+       105.27,
+       0.35
+      ],
+      [
+       106.11,
+       -0.21
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "surprised"
+      ],
+      [
+       104.94,
+       "surprised"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 19
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : Léopoldville 1949"
+  },
+  {
+   "id": "034a-close",
+   "from": 107.19,
+   "to": 109.31,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     107.19,
+     700,
+     520.9,
+     4.05
+    ],
+    [
+     109.31,
+     706,
+     524.9,
+     4.37
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 700,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       107.72,
+       0.17
+      ],
+      [
+       108.46,
+       0.4
+      ]
+     ],
+     "look": [
+      [
+       107.61,
+       0.3
+      ],
+      [
+       108.36,
+       0.72
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "surprised"
+      ],
+      [
+       107.34,
+       "sad"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 19
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : Léopoldville 1949"
+  },
+  {
+   "id": "035a-medium",
+   "from": 109.31,
+   "to": 110.69,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     109.31,
+     680,
+     605.0,
+     2.34
+    ],
+    [
+     110.69,
+     700,
+     595.0,
+     2.57
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-teen",
+     "x": 700,
+     "y": 935,
+     "height": 500,
+     "facing": 1,
+     "turn": [
+      [
+       109.66,
+       -0.26
+      ],
+      [
+       110.14,
+       0.16
+      ]
+     ],
+     "look": [
+      [
+       109.59,
+       -0.47
+      ],
+      [
+       110.07,
+       0.28
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "surprised"
+      ],
+      [
+       109.46,
+       "sad"
+      ]
+     ],
+     "arms": "rest",
+     "seed": 19
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : Léopoldville 1949"
+  },
+  {
+   "id": "036a-wide",
+   "from": 110.69,
+   "to": 114.23,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     110.69,
+     2440,
+     560,
+     1.0
+    ],
+    [
+     114.23,
+     2440,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": [
+      [
+       110.69,
+       2600
+      ],
+      [
+       113.09,
+       2900,
+       "out"
+      ]
+     ],
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "action": "walk",
+     "move": [
+      [
+       112.69,
+       1
+      ],
+      [
+       113.19,
+       0
+      ]
+     ],
+     "turn": [
+      [
+       111.58,
+       0.21
+      ],
+      [
+       112.81,
+       0.45
+      ]
+     ],
+     "look": [
+      [
+       111.4,
+       0.38
+      ],
+      [
+       112.64,
+       0.81
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       110.84,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": 110.89
+    },
+    {
+     "type": "name",
+     "text": "FORCE PUBLIQUE",
+     "at": 111.14,
+     "sub": "armée coloniale belge",
+     "actor": 0,
+     "head": 1.12
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "037a-medium",
+   "from": 114.23,
+   "to": 116.16,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     114.23,
+     2880,
+     565.4,
+     2.09
+    ],
+    [
+     116.16,
+     2900,
+     555.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       114.71,
+       -0.12
+      ],
+      [
+       115.39,
+       0.06
+      ]
+     ],
+     "look": [
+      [
+       114.62,
+       -0.22
+      ],
+      [
+       115.29,
+       0.12
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       114.38,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "038a-close",
+   "from": 116.16,
+   "to": 118.41,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     116.16,
+     2900,
+     456.65,
+     4.4
+    ],
+    [
+     118.41,
+     2906,
+     460.65,
+     4.75
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       116.72,
+       0.39
+      ],
+      [
+       117.51,
+       -0.12
+      ]
+     ],
+     "look": [
+      [
+       116.61,
+       0.7
+      ],
+      [
+       117.4,
+       -0.21
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       116.31,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "039a-medium",
+   "from": 118.41,
+   "to": 122.95,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     118.41,
+     2880,
+     565.4,
+     2.09
+    ],
+    [
+     122.95,
+     2900,
+     555.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       119.54,
+       -0.21
+      ],
+      [
+       121.13,
+       -0.27
+      ]
+     ],
+     "look": [
+      [
+       119.32,
+       -0.39
+      ],
+      [
+       120.91,
+       -0.49
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       118.56,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "039b-wide",
+   "from": 122.95,
+   "to": 127.49,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     122.95,
+     2440,
+     560,
+     1.0
+    ],
+    [
+     127.49,
+     2440,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       124.08,
+       0.31
+      ],
+      [
+       125.67,
+       -0.02
+      ]
+     ],
+     "look": [
+      [
+       123.86,
+       0.55
+      ],
+      [
+       125.45,
+       -0.04
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       123.1,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "040a-close",
+   "from": 127.49,
+   "to": 131.17,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     127.49,
+     2900,
+     456.65,
+     4.4
+    ],
+    [
+     131.17,
+     2906,
+     460.65,
+     4.75
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       128.41,
+       0.1
+      ],
+      [
+       129.7,
+       0.22
+      ]
+     ],
+     "look": [
+      [
+       128.23,
+       0.19
+      ],
+      [
+       129.51,
+       0.4
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       127.64,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    },
+    {
+     "type": "date",
+     "text": "1950",
+     "at": 127.69,
+     "out": 131.07
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "041a-medium",
+   "from": 131.17,
+   "to": 133.11,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     131.17,
+     2880,
+     565.4,
+     2.09
+    ],
+    [
+     133.11,
+     2900,
+     555.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       131.66,
+       -0.06
+      ],
+      [
+       132.33,
+       0.48
+      ]
+     ],
+     "look": [
+      [
+       131.56,
+       -0.1
+      ],
+      [
+       132.24,
+       0.87
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       131.32,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "042a-close",
+   "from": 133.11,
+   "to": 135.88,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.35,
+   "camera": [
+    [
+     133.11,
+     2900,
+     456.65,
+     4.4
+    ],
+    [
+     135.88,
+     2906,
+     460.65,
+     4.75
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       133.8,
+       0.29
+      ],
+      [
+       134.77,
+       0.48
+      ]
+     ],
+     "look": [
+      [
+       133.66,
+       0.51
+      ],
+      [
+       134.63,
+       0.86
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       133.26,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "043a-medium",
+   "from": 135.88,
+   "to": 137.6,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.5,
+   "camera": [
+    [
+     135.88,
+     2880,
+     565.4,
+     2.09
+    ],
+    [
+     137.6,
+     2900,
+     555.4,
+     2.3
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       136.31,
+       0.09
+      ],
+      [
+       136.91,
+       0.24
+      ]
+     ],
+     "look": [
+      [
+       136.22,
+       0.17
+      ],
+      [
+       136.83,
+       0.42
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       136.03,
+       "pensive"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  },
+  {
+   "id": "044a-wide",
+   "from": 137.6,
+   "to": 140.64,
+   "set": "village",
+   "grade": 0.5,
+   "shake": 0.45,
+   "camera": [
+    [
+     137.6,
+     2440,
+     560,
+     1.0
+    ],
+    [
+     140.64,
+     2440,
+     590,
+     1.12
+    ]
+   ],
+   "actors": [
+    {
+     "model": "mobutu-soldier",
+     "x": 2900,
+     "y": 935,
+     "height": 560,
+     "facing": 1,
+     "turn": [
+      [
+       138.36,
+       -0.16
+      ],
+      [
+       139.42,
+       -0.29
+      ]
+     ],
+     "look": [
+      [
+       138.21,
+       -0.29
+      ],
+      [
+       139.27,
+       -0.51
+      ]
+     ],
+     "expr": [
+      [
+       0,
+       "stern"
+      ],
+      [
+       137.75,
+       "stern"
+      ]
+     ],
+     "arms": "behind",
+     "seed": 20
+    }
+   ],
+   "overlays": [
+    {
+     "type": "location",
+     "text": "LÉOPOLDVILLE",
+     "at": -10
+    }
+   ],
+   "todo": "décor à créer : caserne de la Force publique"
+  }
+ ],
+ "flashes": [
+  [
+   39.92,
+   0.65
+  ],
+  [
+   85.71,
+   0.65
+  ],
+  [
+   110.69,
+   0.65
+  ]
+ ],
+ "fadeOut": 0.5
+}

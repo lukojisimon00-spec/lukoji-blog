@@ -1,0 +1,27 @@
+{
+  "id": "ep01-draft",
+  "title": "LE PRÉSIDENT · Mobutu · épisode 1 (brouillon auto)",
+  "source_audio": "/root/.claude/uploads/07638bcf-39a0-54ce-863b-5cf8163e61e5/b531c44a-lv_0_20261203004229.mp4",
+  "sentences": "ep01-sentences.json",
+  "range": [0, 44],
+  "names": {
+    "Mobutu Sese Seko": {"model": "mobutu-old", "label": "MOBUTU SESE SEKO", "sub": "(c'est toi)"},
+    "Albéric Gbemani": {"model": "father", "label": "ALBÉRIC GBEMANI", "sub": "ton père"},
+    "Mama Yemo": {"model": "mama-yemo", "label": "MAMA YEMO", "sub": "ta mère"},
+    "Joseph-Désiré": {"model": "mobutu-child", "label": "JOSEPH-DÉSIRÉ", "sub": "Mobutu"},
+    "Force publique": {"model": "mobutu-soldier", "label": "FORCE PUBLIQUE", "sub": "armée coloniale belge"}
+  },
+  "places": {"Lisala": "LISALA", "Léopoldville": "LÉOPOLDVILLE", "Zaïre": "ZAÏRE", "Congo belge": "CONGO BELGE"},
+  "scenes": [
+    {"from": 0, "set": "palace", "cast": ["mobutu-old"], "mood": "stern", "location": "KINSHASA · 1997"},
+    {"from": 9, "set": "palace", "cast": ["mobutu-old"], "mood": "stern"},
+    {"from": 12, "set": "village", "cast": ["mobutu-child"], "mood": "happy", "location": "CONGO BELGE · LISALA"},
+    {"from": 15, "set": "village", "cast": ["mobutu-child", "father"], "mood": "happy"},
+    {"from": 16, "set": "village", "cast": ["mobutu-child", "mama-yemo"], "mood": "happy"},
+    {"from": 18, "set": "village", "cast": ["mobutu-child"], "mood": "pensive"},
+    {"from": 22, "set": "village", "cast": ["mobutu-child", "mama-yemo"], "mood": "sad"},
+    {"from": 26, "set": "village", "cast": ["mobutu-teen"], "mood": "pensive", "missing_set": "école de mission"},
+    {"from": 33, "set": "village", "cast": ["mobutu-teen"], "mood": "surprised", "missing_set": "Léopoldville 1949"},
+    {"from": 36, "set": "village", "cast": ["mobutu-soldier"], "mood": "stern", "missing_set": "caserne de la Force publique"}
+  ]
+}
