@@ -114,7 +114,7 @@ export const MOBUTU_TEEN: Model = {
   outfit: {kind: 'shirt', top: '#f1ece0', bottom: '#2f3a4a', shoes: '#2a1d14', sleeves: 'short', shorts: true},
 };
 export const MOBUTU_YOUNG: Model = {
-  id: 'mobutu-young', name: 'JOSEPH-DÉSIRÉ MOBUTU',
+  id: 'mobutu-young', name: 'JOSEPH-DÉSIRÉ MOBUTU (JOURNALISTE)',
   body: {...ADULT, shW: 110, hipW: 44, legW: 60, armW: 50, belly: 0.05},
   face: {...YOUNG_FACE, glasses: 'thin'},
   outfit: {kind: 'suit', top: '#2e3440', bottom: '#2e3440', shoes: '#1d1a19', tie: '#7a1e1e', sleeves: 'long'},
@@ -131,7 +131,7 @@ export const MOBUTU_PRESIDENT: Model = {
 };
 
 /** age ladder used by the sheet and future episodes */
-export const MOBUTU_AGES = [MOBUTU_BABY, MOBUTU_CHILD, MOBUTU_TEEN, MOBUTU_YOUNG, MOBUTU_SOLDIER, MOBUTU_PRESIDENT, MOBUTU_OLD];
+export const MOBUTU_AGES = [MOBUTU_BABY, MOBUTU_CHILD, MOBUTU_TEEN, MOBUTU_SOLDIER, MOBUTU_YOUNG, MOBUTU_PRESIDENT, MOBUTU_OLD];
 
 /* ---- family (episode 1) ---- */
 export const FATHER_GBEMANI: Model = {
