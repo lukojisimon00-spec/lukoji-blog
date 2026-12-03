@@ -209,8 +209,8 @@ export const Head: React.FC<HeadProps> = ({face, R, Hh, expr, look, lookY = 0, t
     [-1, 1].forEach((s) => {
       const [gx, gyy] = X(s * 0.37, eyeY - 0.01);
       const w = R * 0.52, h = Hh * 0.33;
-      g.push(<rect key={`l${s}`} x={gx - w / 2} y={gyy - h / 2} width={w} height={h} rx={h * 0.22} fill={face.glasses === 'dark' ? '#1b1717' : '#dfeaf0'} fillOpacity={face.glasses === 'dark' ? 1 : 0.16} stroke="#0f0d0c" strokeWidth={lw * 2.2} />);
-      g.push(<path key={`t${s}`} d={poly([[gx - w / 2 + 2, gyy - h / 2], [gx + w / 2 - 2, gyy - h / 2]], false)} stroke="#0f0d0c" strokeWidth={lw * 3} strokeLinecap="round" />);
+      g.push(<rect key={`l${s}`} x={gx - w / 2} y={gyy - h / 2} width={w} height={h} rx={h * 0.22} fill={face.glasses === 'dark' ? '#1b1717' : '#dfeaf0'} fillOpacity={face.glasses === 'dark' ? 1 : 0.16} stroke="#0f0d0c" strokeWidth={lw * (face.glasses === 'thin' ? 1.1 : 2.2)} />);
+      if (face.glasses !== 'thin') g.push(<path key={`t${s}`} d={poly([[gx - w / 2 + 2, gyy - h / 2], [gx + w / 2 - 2, gyy - h / 2]], false)} stroke="#0f0d0c" strokeWidth={lw * 3} strokeLinecap="round" />);
       g.push(<path key={`gl${s}`} d={poly([[gx - s * w * 0.25, gyy - h * 0.15], [gx - s * w * 0.05, gyy - h * 0.32]], false)} stroke="#fff" strokeOpacity={0.6} strokeWidth={lw * 0.9} strokeLinecap="round" />);
       if (go < 0.2) g.push(<path key={`a${s}`} d={poly([[gx + s * w / 2, gyy - h * 0.3], [s * R * 0.98 - turn * 0.18 * R, -Hh * 0.04]], false)} stroke="#0f0d0c" strokeWidth={lw * 1.6} />);
     });
@@ -220,6 +220,17 @@ export const Head: React.FC<HeadProps> = ({face, R, Hh, expr, look, lookY = 0, t
 
   // hats
   if (face.hat === 'toque' && hatOff < 1) els.push(<Toque key="toque" R={R} Hh={Hh} lw={lw} off={hatOff} fx={fx * 0.3} uid={uid} />);
+  if (face.hat === 'kepi' && hatOff < 1) {
+    const c = face.hatCol ?? '#6b6a3e', by = -Hh * 0.55;
+    els.push(
+      <g key="kepi" transform={`translate(${fx * 0.25 + hatOff * R * 0.8} ${-hatOff * Hh * 2.4}) rotate(${hatOff * 20})`} opacity={1 - hatOff * hatOff}>
+        <path d={smooth([[-R * 0.98, by], [-R * 0.9, by - Hh * 0.7], [0, by - Hh * 0.8], [R * 0.9, by - Hh * 0.7], [R * 0.98, by], [0, by + Hh * 0.06]])} fill={c} stroke={INK} strokeWidth={lw} />
+        <path d={poly([[-R * 1.0, by - Hh * 0.02], [R * 1.0, by - Hh * 0.02], [R * 0.98, by - Hh * 0.18], [-R * 0.98, by - Hh * 0.18]])} fill={shade(c, -0.3)} stroke={INK} strokeWidth={lw * 0.8} />
+        <path d={smooth([[-R * 0.95 + fx * 0.3, by + Hh * 0.02], [fx * 0.5, by + Hh * 0.2], [R * 0.95 + fx * 0.3, by + Hh * 0.02]], false)} fill="none" stroke="#1b1612" strokeWidth={lw * 3.2} strokeLinecap="round" />
+        <circle cx={fx * 0.3} cy={by - Hh * 0.42} r={R * 0.11} fill="#d9b24a" stroke={INK} strokeWidth={lw * 0.6} />
+      </g>,
+    );
+  }
   if (face.hat === 'headwrap') {
     const c = face.hatCol ?? '#e2a136';
     els.push(

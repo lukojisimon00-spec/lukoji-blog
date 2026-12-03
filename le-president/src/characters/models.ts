@@ -88,3 +88,62 @@ export const VILLAGE_KID: Model = {
   face: {shape: 'child', skin: '#7a4a2c', skinDark: '#5a341d', eyes: 'child', nose: 'small', hair: 'kid', hairCol: '#1a1210'},
   outfit: {kind: 'tee', top: '#d9922e', bottom: '#4a5a6a', shoes: '#4a2c1a', shorts: true, sleeves: 'short', barefoot: true},
 };
+
+/* ---- Mobutu through the ages (same face DNA: broad nose, almond eyes, strong jaw) ---- */
+const BABY: Body = {
+  headY: -720, headR: 210, headH: 225, neckY: -510, shY: -490, shW: 110, hipY: -250, hipW: 46,
+  thigh: 120, shin: 105, upper: 100, fore: 88, legW: 66, armW: 54, hand: 30, foot: 40, belly: 0.9,
+};
+const TEEN: Body = {
+  headY: -845, headR: 92, headH: 112, neckY: -735, shY: -705, shW: 100, hipY: -430, hipW: 42,
+  thigh: 222, shin: 205, upper: 150, fore: 134, legW: 56, armW: 46, hand: 26, foot: 42, belly: 0.05,
+};
+const CHILD_FACE = MOBUTU_CHILD.face;
+const YOUNG_FACE: Face = {shape: 'mobutu', skin: MOB_SKIN, skinDark: MOB_DARK, eyes: 'adult', nose: 'broad', lines: 0, hair: 'short', hairCol: '#16100c'};
+
+export const MOBUTU_BABY: Model = {
+  id: 'mobutu-baby', name: 'BÉBÉ JOSEPH-DÉSIRÉ',
+  body: BABY,
+  face: {...CHILD_FACE, hair: 'kid'},
+  outfit: {kind: 'pagne', top: '#efe6d2', bottom: '#efe6d2', pattern: '#d9a441', shoes: '#4a2c1a', sleeves: 'short', barefoot: true},
+};
+export const MOBUTU_TEEN: Model = {
+  id: 'mobutu-teen', name: 'JOSEPH-DÉSIRÉ (ADO)',
+  body: TEEN,
+  face: {...YOUNG_FACE, eyes: 'adult'},
+  outfit: {kind: 'shirt', top: '#f1ece0', bottom: '#2f3a4a', shoes: '#2a1d14', sleeves: 'short', shorts: true},
+};
+export const MOBUTU_YOUNG: Model = {
+  id: 'mobutu-young', name: 'JOSEPH-DÉSIRÉ MOBUTU',
+  body: {...ADULT, shW: 110, hipW: 44, legW: 60, armW: 50, belly: 0.05},
+  face: {...YOUNG_FACE, glasses: 'thin'},
+  outfit: {kind: 'suit', top: '#2e3440', bottom: '#2e3440', shoes: '#1d1a19', tie: '#7a1e1e', sleeves: 'long'},
+};
+export const MOBUTU_SOLDIER: Model = {
+  id: 'mobutu-soldier', name: 'SERGENT MOBUTU',
+  body: {...ADULT, shW: 114, hipW: 45, legW: 62, armW: 52, belly: 0.05},
+  face: {...YOUNG_FACE, glasses: 'thick', hat: 'kepi', hatCol: '#6b6a3e'},
+  outfit: {kind: 'uniform', top: '#7b7a4c', bottom: '#6f6e43', shoes: '#1d1a19', sleeves: 'long'},
+};
+export const MOBUTU_PRESIDENT: Model = {
+  ...MOBUTU_ADULT, id: 'mobutu-president', name: 'MOBUTU SESE SEKO',
+  outfit: {...MOBUTU_OLD.outfit, top: '#3d4650', bottom: '#38414a', pinstripe: false},
+};
+
+/** age ladder used by the sheet and future episodes */
+export const MOBUTU_AGES = [MOBUTU_BABY, MOBUTU_CHILD, MOBUTU_TEEN, MOBUTU_YOUNG, MOBUTU_SOLDIER, MOBUTU_PRESIDENT, MOBUTU_OLD];
+
+/* ---- family (episode 1) ---- */
+export const FATHER_GBEMANI: Model = {
+  id: 'father', name: 'ALBÉRIC GBEMANI',
+  body: {...ADULT, shW: 110, hipW: 46, legW: 62, armW: 52, belly: 0.3},
+  face: {shape: 'oval', skin: '#5a341f', skinDark: '#40240f', eyes: 'adult', nose: 'broad', lines: 0.4, hair: 'short', hairCol: '#16100c', mustache: '#16100c'},
+  outfit: {kind: 'shirt', top: '#f4f1ea', bottom: '#e9e4d8', shoes: '#3a2a20', sleeves: 'short'},
+};
+export const MAMA_YEMO: Model = {
+  id: 'mama-yemo', name: 'MAMA YEMO',
+  body: {...ADULT, shW: 104, hipW: 46, legW: 60, armW: 48, belly: 0.35, headR: 72},
+  face: {shape: 'round', skin: '#62391f', skinDark: '#4a2915', eyes: 'adult', nose: 'broad', hair: 'none', hairCol: '#1a1210',
+    hat: 'headwrap', hatCol: '#2f8a4a', earrings: true},
+  outfit: {kind: 'pagne', top: '#1f6a44', bottom: '#1f6a44', pattern: '#f2c040', shoes: '#4a2c1a', sleeves: 'short'},
+};

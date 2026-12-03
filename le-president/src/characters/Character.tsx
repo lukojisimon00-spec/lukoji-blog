@@ -141,6 +141,24 @@ export const Character: React.FC<CharProps> = (p) => {
     torso.push(<path key="pocket" d={poly([[bw * 0.38, shY + 150], [bw * 0.72, shY + 146], [bw * 0.66, shY + 128], [bw * 0.44, shY + 132]])} fill="#ecebe6" stroke={INK} strokeWidth={lw * 0.7} />);
     torso.push(<path key="pk" d={poly([[bw * 0.35, shY + 152], [bw * 0.76, shY + 147]], false)} stroke={INK} strokeWidth={lw} />);
     [-1, 1].forEach((sd) => torso.push(<path key={`hp${sd}`} d={poly([[sd * waistW * 0.35, hipY + 30], [sd * waistW * 0.85, hipY + 26]], false)} stroke={INK} strokeWidth={lw * 0.8} />));
+  } else if (O.kind === 'suit') {
+    torso.push(<path key="shirt" d={poly([[-40, shY - 12], [40, shY - 12], [0, shY + 170]])} fill="#f3f0e8" stroke={INK} strokeWidth={lw * 0.7} />);
+    if (O.tie) torso.push(<path key="tie" d={poly([[-10, shY + 2], [10, shY + 2], [16, shY + 150], [0, shY + 172], [-16, shY + 150]])} fill={O.tie} stroke={INK} strokeWidth={lw * 0.7} />);
+    [-1, 1].forEach((sd) => torso.push(<path key={`lap${sd}`} d={poly([[sd * 40, shY - 14], [sd * bw * 0.7, shY + 10], [sd * bw * 0.55, shY + 60], [sd * 6, shY + 190]])} fill={shade(O.top, 0.12)} stroke={INK} strokeWidth={lw} strokeLinejoin="round" />));
+    torso.push(<circle key="b1" cx={0} cy={shY + 220} r={7} fill="#111" />);
+  } else if (O.kind === 'uniform') {
+    // Force Publique / ANC tunic: stand collar, 4 pockets, belt, brass buttons, epaulettes
+    torso.push(<path key="col" d={poly([[-36, shY - 14], [36, shY - 14], [30, shY + 14], [-30, shY + 14]])} fill={shade(O.top, -0.12)} stroke={INK} strokeWidth={lw * 0.8} />);
+    torso.push(<path key="plk" d={poly([[0, shY + 14], [0, hemY]], false)} stroke={INK} strokeWidth={lw * 0.8} />);
+    for (let k = 0; k < 5; k++) torso.push(<circle key={`bt${k}`} cx={-7} cy={shY + 40 + k * ((hemY - shY - 60) / 5)} r={6} fill="#d9b24a" stroke={INK} strokeWidth={lw * 0.5} />);
+    [-1, 1].forEach((sd) => {
+      torso.push(<path key={`ep${sd}`} d={poly([[sd * bw * 0.45, shY - 2], [sd * bw * 0.98, shY + 18], [sd * bw * 0.96, shY + 36], [sd * bw * 0.45, shY + 18]])} fill={shade(O.top, -0.15)} stroke={INK} strokeWidth={lw * 0.7} />);
+      torso.push(<path key={`pk${sd}`} d={poly([[sd * bw * 0.2, shY + 70], [sd * bw * 0.68, shY + 66], [sd * bw * 0.66, shY + 140], [sd * bw * 0.22, shY + 144]])} fill="none" stroke={INK} strokeWidth={lw * 0.7} />);
+      torso.push(<path key={`pf${sd}`} d={poly([[sd * bw * 0.18, shY + 64], [sd * bw * 0.7, shY + 60], [sd * bw * 0.7, shY + 88], [sd * bw * 0.18, shY + 92]])} fill={shade(O.top, 0.08)} stroke={INK} strokeWidth={lw * 0.7} />);
+      torso.push(<path key={`lp${sd}`} d={poly([[sd * waistW * 0.25, hipY + 10], [sd * waistW * 0.85, hipY + 6], [sd * waistW * 0.88, hipY + 70], [sd * waistW * 0.28, hipY + 74]])} fill="none" stroke={INK} strokeWidth={lw * 0.7} />);
+    });
+    torso.push(<path key="belt" d={poly([[-waistW * 1.02, hipY - 30], [waistW * 1.02, hipY - 30], [waistW * 1.02, hipY - 4], [-waistW * 1.02, hipY - 4]])} fill="#4a3220" stroke={INK} strokeWidth={lw * 0.8} />);
+    torso.push(<rect key="bk" x={-16} y={hipY - 34} width={32} height={34} rx={4} fill="#d9b24a" stroke={INK} strokeWidth={lw * 0.7} />);
   } else if (O.kind === 'tee' || O.kind === 'shirt') {
     torso.push(<path key="nk" d={smooth([[-30, shY - 8], [0, shY + 26], [30, shY - 8]], false)} fill={shade(O.top, -0.1)} stroke={INK} strokeWidth={lw * 0.8} />);
     if (O.kind === 'shirt') {
