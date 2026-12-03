@@ -29,7 +29,7 @@ MODEL = {  # height px at character plane, head centre fraction, head half-heigh
 }
 SETS = {  # ground line, legal camera x range for a zoom-1 frame, character marks, default facing, wide-shot centre y, grade
     'palace':  dict(y=1010, xr=(700, 1260), marks=[1430, 1250], facing=-1, wy=560, grade=0.9, props=[{"type": "desk", "x": 620, "y": 965, "s": 0.85}]),
-    'village': dict(y=935, xr=(460, 2440), marks=[1000, 1750, 2450, 700, 2900], facing=1, wy=560, grade=0.5, props=[]),
+    'village': dict(y=935, xr=(460, 2440), marks=[1000, 1750, 2450, 1250, 2000], facing=1, wy=560, grade=0.5, props=[]),
 }
 MOODS = [  # keyword -> expression (first match wins), else scene mood
     ('sad', r"meurt|mort|effondr|quitter|abandonn|lourde|renvoy|difficile|change\b|pas toujours"),
